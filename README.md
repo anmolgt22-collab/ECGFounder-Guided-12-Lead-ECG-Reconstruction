@@ -44,9 +44,7 @@ The output ZIP is a report archive, not an input bundle. To reproduce inference,
 
 ## Reproducibility and scope
 
-This notebook uses the original frozen M0, T2, R5 and R18-A checkpoints as components of GT, along with the frozen D12 classifier. It recomputes the proposed model's results from the original test recordings rather than using manuscript values. It also retains the original locked reference reports for comparison and audit. Baseline and ablation models are not independently evaluated by this GT-only notebook; their original notebooks and results are required for comparative claims.
-
-If hashes or validation replay checks fail, locate the original artifacts rather than bypassing checks. Reconcile any discrepancy between newly computed results, the original reports and manuscript claims before reporting final results. The locked set was previously evaluated; this is a reproduction, not a new blind test.
+This notebook uses the original frozen M0, T2, R5 and R18-A checkpoints as components of GT, along with the frozen D12 classifier. It recomputes the proposed model's results from the original test recordings rather than using manuscript values. It also retains the original locked reference reports for comparison and audit. 
 
 This repository is intended for research and reproducibility, not clinical use.
 
