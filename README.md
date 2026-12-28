@@ -8,7 +8,7 @@ Reproduction notebook for the proposed Gated Temporal Fusion (GT, originally R18
 - `README.md`: setup and reproduction instructions.
 - Preprocessing notebook (Notebook 01), if included: preparation of the original PTB-XL input cache.
 
-The separate **GT_Reproduction_Bundle** contains the original locked checkpoints, configuration files, preprocessed inputs and reference evaluation outputs. Obtain access from the repository owner through the restricted Google Drive share. The bundle must be extracted before running the notebook.
+The separate **GT_Reproduction_Bundle** contains the original locked checkpoints, configuration files, preprocessed inputs and reference evaluation outputs. Obtain access from the repository owner through the restricted Google Drive share. The bundle must be extracted before running the notebook.https://drive.google.com/drive/folders/1Ccn0ctg3bS3xNfofhWtV_uXOVWY2XmO_?usp=drive_link
 
 ## Data
 
